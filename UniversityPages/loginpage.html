@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body{
+            font-family: arial,sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        .image_container{
+            margin-top: 70px;
+            margin-left: 5px;
+            width: 100%;
+            /* max-width: 500px; */
+            height: auto;
+        }
+        .login_container{
+            margin-left: 5px;
+            margin-right: 20px;
+            background-color: white;
+            padding: 20px;
+            padding-right: 40px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        h2{
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #333;
+            text-align: left
+        }
+        p{
+            text-align: left;
+        }
+        #text,#password{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            margin: 20px 10px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 100px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #004d00;
+        }
+        .new_applicant{
+            background-color: transparent;
+            color: #006400;
+            border: 2px solid #006400;
+            display: inline-block;
+            width: 90%;
+            margin-left: 17px;
+            padding: 10px;
+            border-radius: 100px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .new_applicant:hover{
+            background-color: #12da12;
+        }
+        label{
+            display: inline-block;
+            /* display: flex; */
+            /* align-items: center; */
+            margin-top: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <!-- university image -->
+        <div class="image_container">
+            <img src="uni.jpg" alt="University image">
+        </div>
+        <!-- login page -->
+        <div class="login_container">
+            <h2>Login</h2>
+            <p>Login To Your Account</p>
+            <form>
+                <input type="text" id="text" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <label for="check">
+                    <input type="checkbox" id="check"> Remember me
+                </label>
+                <button type="submit" onclick="location.href='form.html';">Log In</button>
+            </form>
+            <a href="signuppage.html" class="new_applicant">New Applicant &#8594</a>
+        </div>
+    </div>
+</body>
+</html>

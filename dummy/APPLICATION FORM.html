@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);            ;
+            background-color: rgb(243, 243, 230);
+            margin: 60px;
+            display: flex;
+            flex-direction: column;
+            width: 1200px;
+            padding: 10px;
+        }
+
+        /* box changings */
+        /* .boxA,.boxB,.boxC,.boxD,.boxE,.boxF,.boxG,.boxH,.boxI,.boxJ{
+            background-color: rgb(248, 248, 94);
+            margin: 5px;
+            padding: 5px;
+            display: flex;
+            flex-direction: row;
+        } */
+
+        h3{
+            display: block;
+            /* margin-bottom: -15px; */
+            /* margin-left: 5px;
+            margin-bottom: 5px;
+            margin-top: 5px; */
+            margin: 12px;
+            margin-left: -2px;
+            color: rgb(10, 138, 10);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+        }
+        .box1,.box3,.box7,.box11,.box13,.box16,.box23,.box26{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            display: inline-block;
+            width: 20%;
+            margin-right: 2%;
+        }
+        .box2,.box4,.box8,.box12,.box14,.box17,.box24,.box27{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            margin-left: 20px;
+            display: inline-block;
+            width: 20%;
+            margin-right: 2%;
+        }
+
+
+        .box5,.box9,.box18,.box25,.box28{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            margin-left: 50px; 
+            display: inline-block;
+            width: 20%;
+            margin-right: 2%; 
+        }
+        .box6,.box10,.box19{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            margin-left: 20px;
+            display: inline-block;
+            width: 20%;
+            margin-right: 2%;
+        }
+        .box15,.box21{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            margin-left: 50px; 
+            display: inline-block;
+            width: 43.5%;
+            margin-right: 2%; 
+        }
+        .box20,.box22{
+            display: flex;
+            flex-direction: column;
+            margin: 5px;
+            display: inline-block;
+            width: 43.5%;
+            margin-right: 2%;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        input[type="date"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        label {
+            display: block;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 10px;
+            margin-top: 10px;
+            /* font-weight:bold; */
+        }
+        h2{
+            color: rgb(13, 107, 13);
+            font-size: 25px;
+            font-weight: 700;
+            text-align: center;
+            margin: 10px;
+        }
+
+        .logout-btn {
+            display: inline-block;
+            background-color: #f80202;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-right: 800px;
+            margin-top: 40px;
+            margin-bottom: 10px;
+            width: 250px;
+            margin-bottom: -1px;
+        }
+        .logout-btn:hover {
+            background-color: #8f1b1b;
+        }
+        .submit-btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 250px;
+            margin-left: 930px;
+            margin-top: -40px;
+            margin-bottom: 5px;
+            
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3 style="color: rgb(250, 31, 31);">Fields Marked with Asterik(*) are Mandatory</h3>
+        <h2 id="mainhead">Candidate Personal Information</h2>
+        <h3>Domicile</h3>
+        <div class="boxA">
+   
+            <div class="box1">
+                <label for="province">Province *</label>
+                <select id="province" name="province" required>
+                    <option value="Select1" disabled selected>Select</option>
+                    <option value="punjab">Punjab</option>
+                    <option value="sindh">Sindh</option>
+                    <option value="kpk">KPK</option>
+                    <option value="baloch">Balouchistan</option>
+                    <option value="azad">Azad Kashmir</option>
+                    <option value="gilgit">Gilgit Baltistan</option>
+                </select>
+            </div>
+            <div class="box2">
+                <label for="district">Domicile District *</label>
+                <select id="district" name="district" required>
+                    <option value="">Select District</option>
+                    <option value="rawapindi">Rawalpindi</option>
+                    <option value="aur pta nhi">Aur Pta Nhi</option>
+                    <option value="aur pta nhi">Aur Pta Nhi</option>
+                    <option value="aur pta nhi">Aur Pta Nhi</option>
+                    <option value="aur pta nhi">Aur Pta Nhi</option>
+                </select>
+            </div>
+        </div>
+ 
+<!-- dosra daba /////////////////////////////////////////////// -->
+
+        <h3>Student Info</h3>
+        <div class="boxB">
+            <div class="box3">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter name" required>
+            </div>
+            <div class="box4">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="box5">
+                <label for="cnic">CNIC No *</label>
+                <input type="text" id="cnic" name="cnic" required>
+            </div>
+            <div class="box6">
+                <label for="gender">Gender *</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- 3rd  daba /////////////////////////////////////////////////// -->
+        <div class="boxC">
+            <div class="box7">
+                <label for="rural_urban">Urban/Rural *</label>
+                <select id="rural_urban" name="rural_urban" required>
+                    <option value="">Select</option>
+                    <option value="urban">Urban</option>
+                    <option value="rural">Rural</option>
+                </select>
+            </div>
+            <div class="box8">
+                <label for="landline">Landline Number (Without Dashes)</label>
+                <input type="text" id="landline" name="landline" placeholder="051XXXXXXX">
+            </div>
+            <div class="box9">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+            </div>
+            <div class="box10">
+                <label for="mobile">Mobile No</label>
+                <input type="text" id="mobile" name="mobile" placeholder="0300XXXXXXX">
+            </div>
+
+        </div>
+
+        <!-- 4rth daba //////////////////////////////////////////////////////////////// -->
+
+        <div class="boxD">
+            <div class="box11">
+                <label for="religion">Religion *</label>
+                <select id="religion" name="religion" required>
+                    <option value="">Select Religion</option>
+                    <option value="islam">Islam</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div class="box12">
+                <label for="nationality">Nationality *</label>
+                <select id="nationality" name="nationality" required>
+                    <option value="">Select Nationality</option>
+                    <option value="pakistani">Pakistani</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- 5 daba ///////////////////////////////////////////// -->
+
+        <h3>For Ex-Students</h3>
+        <div class="boxE">
+            
+            <div class="box13">
+                <label for="registration">Registration No</label>
+                <input type="number" id="registration">
+            </div>
+
+            <div class="box14">
+                <label for="pre_degree">Previous Degree</label>
+                <select name="pre_degree" id="pre_degree">
+                    <option value="select">Select</option>
+                    <option value="select">Select</option>
+                    <option value="select">Select</option>
+                </select>
+            </div>
+
+            <div class="box15">
+                <label for="actions">Detail of Previous Disciplinary Action</label>
+                <input type="text" id="actions">
+            </div>
+                  
+        </div>
+
+        <!-- 6 daba /////////////////////////////////////// -->
+
+         <h3>FATHER</h3>
+        <div class="boxF">
+            <div class="box16">
+                <label for="name" class="fath">Name *</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="box17">
+                <label for="f_cnic" class="fath">CNIC No *</label>
+                <input type="number" id="f_cnic" required>
+            </div>
+            <div class="box18">
+                <label for="occupation" class="fath">Occupation *</label>
+                <input type="text" id="occupation" required>
+            </div>
+            <div class="box19">
+                <label for="income" class="fath">Annual Income(RS) *</label>
+                <input type="number" id="income" required>
+            </div>
+            
+        </div>
+
+        <!-- 7 daba ///////////////////////////////////////////// -->
+        <h3>ADDRESS</h3>
+        <div class="boxG">
+            <div class="box20">
+                <label for="address">Permenant Address *</label>
+                <input type="text" id="address" required>
+            </div>
+            <div class="box21">
+                <label for="city">City *</label>
+                <select name="city" id="city">
+                    <option value="rawapindi">Rawapindi</option>
+                    <option value="lahore">Lahore</option>
+                    <option value="karachi">Karachi</option>
+                    <option value="islamabad">Islamabad</option>
+                </select>
+            </div>
+        </div>
+        <!-- 8 daba  ////////////////////////////////////////////////////// -->
+        <div class="boxH">
+            <div class="box22">
+                <label for="p_address">Postal Address *</label>
+                <input type="text" id="p_address" required>
+            </div>
+        </div>
+
+        <!-- 9 daba ///////////////////////////////////////////////////////////// -->
+        <h3>GUARDIAN INFO</h3>
+        <div class="boxI">
+
+            <div class="box23">
+                <label for="g_name">Guardian Name</label>
+                <input type="text" id="g_name">
+            </div>
+            <div class="box24">
+                <label for="relation_guardian">Relation with Guardian</label>
+                <select name="relation_guardian" id="relation_guardian">
+                    <option value="father">Father</option>
+                    <option value="uncle">uncle</option>
+                    <option value="??">??</option>
+                </select>
+            </div>
+            <div class="box25">
+                <label for="contact">Contact No</label>
+                <input type="tel" id="contact" placeholder="0300XXXXXXX">
+            </div>
+                    
+        </div>
+
+        <!-- 10 daba        /////////////////////////////////////////////////////// -->
+        <h3>EMERGENCY CONTACT</h3>
+        <div class="boxJ">
+            <div class="box26">
+                <label for="c_name">Contact Name</label>
+                <input type="text" id="c_name">
+            </div>
+            <div class="box27">
+                <label for="relation_contact">Relation with Contact</label>
+                <select name="relation_contact" id="relation_contact">
+                    <option value="father">Father</option>
+                    <option value="uncle">uncle</option>
+                    <option value="??">??</option>
+                </select>
+            </div>
+            <div class="box28">
+                <label for="c_contact">Contact No *</label>
+                <input type="tel" id="c_contact" placeholder="0300XXXXXXX" required>
+            </div>
+        </div>
+
+        <button class="logout-btn" onclick="location.href='loginpage.html';">Logout</button>
+        <button class="submit-btn" onclick="location.href='https://www.google.com';">Submit</button>
+        
+    </div>
+</body>
+</html>

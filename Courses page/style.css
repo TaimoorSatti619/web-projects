@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: beige;
+    overflow-x: hidden;
+
+}
+.container{
+    max-width: 100%;
+    margin: 0 auto;
+    /* box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+    border-radius: 0.8rem;
+}
+a{
+    text-decoration: none;
+}
+header{
+    margin-bottom: 3rem;
+}
+header h1{
+    margin-top: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    line-height: 2rem;
+    font-weight: bolder;
+}
+header p{
+    max-width: 600px;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+
+}
+
+
+
+
+main{
+    background-color: white;
+    /* margin: 2rem; */
+    /* margin-top: 2rem; */
+    height: 100%;
+    display: grid;
+    justify-content: center;
+    gap: 1.5rem;
+    grid-template-columns: repeat(3,1fr);
+    padding: 2rem;
+    width: 100%;
+}
+.card{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(219, 211, 211);
+    border-radius: 0.6rem;
+    height: 100%; 
+}
+.img_container{
+    position: relative;
+    overflow: hidden;
+    height: 15rem;
+}
+.card_img{
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+.card_details{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.card:hover .card_img{
+    transform: scale(1.2);
+    transition-duration: 200ms;
+}
+.card_details h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #000;
+    line-height: 1rem;
+    margin-bottom: 0.8rem;
+}
+.card_details a:hover h2{
+    color: rgb(50, 50, 207);
+}
+.card_details p{
+    font-size: 1rem;
+}
+.btn_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+#load_more{
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+    padding: 0.7rem;
+    border-radius: 0.8rem;
+    background-color: rgba(44, 97, 245, 0.726);
+    color: white;
+    border: none;
+
+}
+#load_more:hover{
+    background-color: green;
+}
+
+
+
+.hidden{
+    display: none;
+}

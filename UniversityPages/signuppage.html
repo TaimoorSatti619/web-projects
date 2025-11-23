@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Page</title>
+
+    <style>
+        body{
+            font-family: arial,sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            /* height: 120vh; */
+            background-color: #f4f4f4;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        .signin_container{
+            margin-left: 20px;
+            margin-right: 5px;
+            background-color: white;
+            padding: 20px;
+            padding-right: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: start;
+        }
+        h2{
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #333;
+            text-align: left
+        }
+        p{
+            text-align: left;
+        }
+        .labels{
+            display:inline-block;
+            margin-right: 80px;
+        }
+        .inputs{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        #SignIn{
+            display: block;
+            text-align: center;
+            width: 300px;
+            padding: 10px;
+            margin: 20px 10px;
+            margin-left: 30px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 100px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        #SignIn:hover{
+            background-color: #004d00;
+        }
+        #backpage{
+            background-color: transparent;
+            color: #006400;
+            border: 2px solid #006400;
+            display: inline-block;
+            width: 90%;
+            margin-left: 19px;
+            padding: 5px;
+            border-radius: 100px;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+        }
+        #backpage:hover{
+            background-color: #12da12;
+        }
+        .img_container{
+            margin-top: -50px;
+            margin-right: 5px;
+            width: 100%;
+            height: auto;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+
+        <!-- sign up form -->
+        <div class="signin_container">
+            <h2>Sign Up</h2>
+            <p>Create your New Account</p>
+            <form>
+                <input type="text" class="inputs" placeholder="Full Name">
+                <input type="text" class="inputs" placeholder="Father Name">
+
+                <p>Gender</p>
+                 <!-- <h3>Gender</h3> -->
+                <!-- <input type="radio" id="male" name="gender"> -->
+                <label for="male" class="labels">
+                    <input type="radio" id="male" name="gender">Male
+                </label>
+                <!-- <input type="radio" id="female" name="gender"> -->
+                <label for="female" class="labels">
+                    <input type="radio" id="female" name="gender">Female
+                </label>
+
+                <input type="tel" class="inputs" placeholder="0300XXXXXXX(without dashes)">
+                <input type="number" class="inputs" placeholder="Cnic Without Dashes">
+                <input type="email" class="inputs" placeholder="email@xyz.com">
+                <input type="email" class="inputs" placeholder="Confirm Email">
+
+                <p>Applying For Degree</p>
+                <select name="degree" id="degree" class="inputs">
+                    <option value="select">Select</option>
+                    <option value="Associate">Associate Degree and B.Ed(1.5)</option>
+                    <option value="Undergraduate">Undergraduate</option>
+                    <option value="Postgraduate">Postgraduate</option>
+                    <option value="Doctorate">Doctorate</option>
+                </select>
+                <a href="form.html" id="SignIn">Sign In</a>
+            </form>
+            <a href="loginpage.html" id="backpage">&#8592 BACK TO LOGIN</a>
+        </div>
+
+        <!-- university image -->
+        <div class="img_container">
+            <img src="uni.jpg" alt="University image">
+        </div>
+
+    </div>
+</body>
+</html>

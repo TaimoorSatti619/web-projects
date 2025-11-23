@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border: none;
+            border-radius: 20px;
+            
+        }
+        h3{
+            font-weight: 100;
+            font-size: medium;
+        }
+        h2{
+            color: rgb(13, 107, 13);
+            font-size: 20px;
+            font-weight: 700;
+        }
+        .form-section {
+            margin-bottom: 20px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            /* font-weight: bold; */
+            font-weight: 550;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .form-group.inline {
+            display: inline-block;
+            width: 48%;
+            margin-right: 2%;
+        }
+        .form-group.inline:last-child{
+            margin-right: 0;
+        }
+        .submit-btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+        .logout-btn {
+            display: inline-block;
+            background-color: #f80202;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-right: 800px;
+        }
+        .logout-btn:hover {
+            background-color: #8f1b1b;
+        }
+        #img {
+            display: block;
+            margin: 0 auto 20px auto;
+            width: 100px;
+        }
+        #mainhead{
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 27px;
+        }
+
+    </style>
+</head>
+<body>
+
+
+<div class="container">
+    
+    <h3 style="color: rgb(250, 31, 31);">Fields Marked with Asterik(*) are Mandatory</h3>
+
+    <h2 id="mainhead">Candidate Personal Information</h2>
+
+
+    <!-- <img src="profile-icon.png" alt="Profile Picture"> -->
+     <label for="" style="text-align: center;">Upload your Picture</label>
+     <input type="file" id="img">
+    
+        <!-- domicle section           //////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Domicile</h2>
+        <div class="form-group inline">
+            <label for="province">Province *</label>
+            <select id="province" name="province" required>
+                <option value="Select1" disabled selected>Select</option>
+                <option value="punjab">Punjab</option>
+                <option value="sindh">Sindh</option>
+                <option value="kpk">KPK</option>
+                <option value="baloch">Balouchistan</option>
+                <option value="azad">Azad Kashmir</option>
+                <option value="gilgit">Gilgit Baltistan</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="district">Domicile District *</label>
+            <select id="district" name="district" required>
+                <option value="">Select District</option>
+                <option value="rawapindi">Rawalpindi</option>
+                <option value="aur pta nhi">Aur Pta Nhi</option>
+                <option value="aur pta nhi">Aur Pta Nhi</option>
+                <option value="aur pta nhi">Aur Pta Nhi</option>
+                <option value="aur pta nhi">Aur Pta Nhi</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- student info section      /////////////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Student Info</h2>
+        <div class="form-group inline">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" placeholder="Enter name" required>
+        </div>
+        <div class="form-group inline">
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+        <div class="form-group inline">
+            <label for="cnic">CNIC No *</label>
+            <input type="text" id="cnic" name="cnic" required>
+        </div>
+        <div class="form-group inline">
+            <label for="gender">Gender *</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="rural_urban">Urban/Rural *</label>
+            <select id="rural_urban" name="rural_urban" required>
+                <option value="">Select</option>
+                <option value="urban">Urban</option>
+                <option value="rural">Rural</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="landline">Landline Number (Without Dashes)</label>
+            <input type="text" id="landline" name="landline" placeholder="051XXXXXXX">
+        </div>
+        <div class="form-group inline">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+        </div>
+        <div class="form-group inline">
+            <label for="mobile">Mobile No</label>
+            <input type="text" id="mobile" name="mobile" placeholder="0300XXXXXXX">
+        </div>
+        <div class="form-group inline">
+            <label for="religion">Religion *</label>
+            <select id="religion" name="religion" required>
+                <option value="">Select Religion</option>
+                <option value="islam">Islam</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="nationality">Nationality *</label>
+            <select id="nationality" name="nationality" required>
+                <option value="">Select Nationality</option>
+                <option value="pakistani">Pakistani</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- for ex student section     ///////////////////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>For Ex-Students</h2>
+        <div class="form-group inline">
+            <label for="reg-no">Registration No.</label>
+            <input type="text" id="reg-no" name="reg-no">
+        </div>
+        <div class="form-group inline">
+            <label for="prev-degree">Previous Degree</label>
+            <select id="prev-degree" name="prev-degree">
+                <option value="">Select Degree</option>
+                <option value="select">Select</option>
+                <option value="select">Select</option>
+                <option value="select">Select</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="disciplinary-action">Detail of Previous Disciplinary Action</label>
+            <input type="text" id="disciplinary-action" name="disciplinary-action">
+        </div>
+    </div>
+
+        <!-- father section      ////////////////////////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Father</h2>
+        <div class="form-group inline">
+            <label for="father-name">Name *</label>
+            <input type="text" id="father-name" name="father-name" placeholder="Father name" required>
+        </div>
+        <div class="form-group inline">
+            <label for="father-cnic">CNIC *</label>
+            <input type="text" id="father-cnic" name="father-cnic" required>
+        </div>
+        <div class="form-group inline">
+            <label for="occupation">Occupation *</label>
+            <input type="text" id="occupation" name="occupation" required>
+        </div>
+        <div class="form-group inline">
+            <label for="annual-income">Annual Income (Rs) *</label>
+            <input type="number" id="annual-income" name="annual-income" required>
+        </div>
+    </div>
+
+         <!-- addresss section                                   ///////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Address</h2>
+        <div class="form-group inline">
+            <label for="perm-address">Permanent Address *</label>
+            <input type="text" id="perm-address" name="perm-address" required>
+        </div>
+        <div class="form-group inline">
+            <label for="city">City *</label>
+            <!-- <input type="text" id="city" name="city" required> -->
+            <select name="city" id="city">
+                <option value="rawapindi">Rawapindi</option>
+                <option value="lahore">Lahore</option>
+                <option value="karachi">Karachi</option>
+                <option value="islamabad">Islamabad</option>
+                <option value=""> ......</option>
+                <option value=""> ......</option>
+                <option value=""> ......</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="postal-address">Postal Address *</label>
+            <input type="text" id="postal-address" name="postal-address" required>
+        </div>
+    </div>
+
+      <!-- guardian section        ////////////////////////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Guardian Info</h2>
+        <div class="form-group inline">
+            <label for="guardian-name">Guardian Name</label>
+            <input type="text" id="guardian-name" name="guardian-name" placeholder="Name">
+        </div>
+        <div class="form-group inline">
+            <label for="relation-guardian">Relation with Guardian</label>
+            <!-- <input type="text" id="relation-guardian" name="relation-guardian"> -->
+            <select name="relation_guardian" id="relation_guardian">
+                <option value="">Select</option>
+                <option value="father">Father</option>
+                <option value="uncle">uncle</option>
+                <option value="??">??</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="guardian-contact">Contact No.</label>
+            <input type="text" id="guardian-contact" name="guardian-contact" placeholder="0300XXXXXXX">
+        </div>
+    </div>
+
+       <!-- emergency setion    ///////////////////////////////////////////////////////////////////// -->
+
+    <div class="form-section">
+        <h2>Emergency Contact</h2>
+        <div class="form-group inline">
+            <label for="emergency-name">Contact Name</label>
+            <input type="text" id="emergency-name" name="emergency-name">
+        </div>
+        <div class="form-group inline">
+            <label for="relation-contact">Relation with Contact</label>
+            <!-- <input type="text" id="relation-contact" name="relation-contact"> -->
+            <select name="relation_contact" id="relation_contact">
+                <option value="">Select</option>
+                <option value="father">Father</option>
+                <option value="uncle">uncle</option>
+                <option value="??">??</option>
+            </select>
+        </div>
+        <div class="form-group inline">
+            <label for="emergency-contact">Contact No.</label>
+            <input type="text" id="emergency-contact" name="emergency-contact" placeholder="0300XXXXXXX">
+        </div>
+    </div>
+
+    <button class="logout-btn" onclick="location.href='loginpage.html';">Logout</button>
+    <button class="submit-btn" onclick="location.href='https://www.google.com';">Submit</button>
+</div>
+
+</body>
+</html>
